@@ -32,19 +32,19 @@
 
 ---
 
-> 1. higher/lower weight -> 1, 2 (hydrogen, chlorine gas)
-> 2. SulfAcid -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 4, 3, 6, 9
-> 3. Solvent -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 4, 3, 6, 9
->    3. dissolved frac -> wash -> 8, 7, 6, 9
-> 4. High-Perf -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 4, 3, 6, 9
->    3. dissolved frac -> wash -> 8, 7, 6, 9
->    4. cleaned frac -> wash -> 8, 7, 6, 9
+1. higher/lower weight -> 1, 2 (hydrogen, chlorine gas)
+2. SulfAcid -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 4, 3, 6, 9
+3. Solvent -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 4, 3, 6, 9
+   3. dissolved frac -> wash -> 8, 7, 6, 9
+4. High-Perf -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 4, 3, 6, 9
+   3. dissolved frac -> wash -> 8, 7, 6, 9
+   4. cleaned frac -> wash -> 8, 7, 6, 9
 
 
 ---
@@ -78,19 +78,19 @@
 
 ---
 
-> 1. higher/lower weight -> 1, 2 (Hydrogen, Chlorine Gas)
-> 2. SulfAcid -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 3, 4
-> 3. Solvent -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 3, 4
->    3. dissolved frac -> wash -> 1, 2, 3
-> 4. High-Perf -> Centrifuge -> 
->    1. prim frac -> return option 1
->    2. sec frac -> wash -> 3, 4
->    3. dissolved frac -> wash -> 1, 2, 3
->    4. cleaned frac -> wash -> 5, 6, 3
+1. higher/lower weight -> 1, 2 (Hydrogen, Chlorine Gas)
+2. SulfAcid -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 3, 4
+3. Solvent -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 3, 4
+   3. dissolved frac -> wash -> 1, 2, 3
+4. High-Perf -> Centrifuge -> 
+   1. prim frac -> return option 1
+   2. sec frac -> wash -> 3, 4
+   3. dissolved frac -> wash -> 1, 2, 3
+   4. cleaned frac -> wash -> 5, 6, 3
 
 ---
 
@@ -125,19 +125,19 @@
 
 ---
 
-> 1. Higher/Lower weight -> 1, 2 (Hydrogen, Chlorine Gas)
-> 2. SulfAcid -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4, 5
-> 3. Solvent -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4, 5
->    3. dissolved frac -> Wash -> 6, 7, 8
-> 4. High-Perf -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4, 5
->    3. dissolved frac -> Wash -> 6, 7, 8
->    4. cleaned frac -> Wash -> 5, 6, 7
+1. Higher/Lower weight -> 1, 2 (Hydrogen, Chlorine Gas)
+2. SulfAcid -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4, 5
+3. Solvent -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4, 5
+   3. dissolved frac -> Wash -> 6, 7, 8
+4. High-Perf -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4, 5
+   3. dissolved frac -> Wash -> 6, 7, 8
+   4. cleaned frac -> Wash -> 5, 6, 7
 
 ---
 
@@ -170,19 +170,19 @@
 
 ---
 
-> 1. Higher/Lower Weight -> 1, 2 (Hydrogen, Chlorine Gas)
-> 2. SulfAcid -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4
-> 3. Solvent -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4
->    3. dissolved frac -> Wash -> 3, 4
-> 4. High-Perf -> Centrifuge ->
->    1. prim frac -> return option 1
->    2. sec frac -> Wash -> 3, 4
->    3. dissolved frac -> Wash -> 3, 4
->    4. cleaned frac -> Wash -> 5, 6
+1. Higher/Lower Weight -> 1, 2 (Hydrogen, Chlorine Gas)
+2. SulfAcid -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4
+3. Solvent -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4
+   3. dissolved frac -> Wash -> 3, 4
+4. High-Perf -> Centrifuge ->
+   1. prim frac -> return option 1
+   2. sec frac -> Wash -> 3, 4
+   3. dissolved frac -> Wash -> 3, 4
+   4. cleaned frac -> Wash -> 5, 6
 
 ---
 
